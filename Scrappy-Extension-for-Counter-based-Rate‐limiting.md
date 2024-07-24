@@ -1,4 +1,3 @@
-# Scrappy Extension for Counter based Rate-limiting
 Although Scrappy is one of the **periodic** k-TAA,  
 we can easily extend Scrappy to make it work as k-TAA.　　
 
