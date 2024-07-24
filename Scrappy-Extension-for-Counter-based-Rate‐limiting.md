@@ -42,7 +42,7 @@ However, the verifier cannot do this.
 This is because the verifier cannot know the remaining choice for the following reasons:
 
 - By random selection of $t'$, verifier cannot infer the $t'$.
-- By Scrappy's unlinkability, the verifier cannot know the remaining choise $t$ because it requires user tracking.  
+- By Scrappy's unlinkability, the verifier cannot know the remaining choice $t$ because it requires user tracking.  
 (Conversely, to know this, the verifier would need to track users with another scheme.)
 
 # Remarks
