@@ -31,16 +31,18 @@ where
 
 # Privacy Consideration
 
-The verifier may attempt to track users by the $t'$.  
-E.g., a verifier tries to track users by remaining choices.  
+The verifier may attempt to track users by the $t'$,  
+e.g., a verifier tries to track users by remaining choices.  
 
 However, the verifier cannot do this.  
 This is because the verifier cannot know the remaining choice for the following reasons:
 
-- By random selection of $t'$, verifier cannot infer the $t'$.
-- By Scrappy's unlinkability, the verifier cannot know the remaining choice $t$ because it requires user tracking.  
-(Conversely, to know this, the verifier would need to track users with another scheme.)
+- Verifier cannot infer the $t'$.
+  - This is because the signer chooses $t'$ randomly.
+- Verifier cannot know the remaining choice $t$.
+  - This is because it requires user tracking but is impossible (due to Scrappy's unlinkability).     
+    (Conversely, to know this, the verifier would need to track users with another scheme.)
 
 # Disclaimer
 
-This is just Kosei Akama's opinion and does not represent our team.
+This is just Kosei Akama's note and does not represent the opinion of our team.
