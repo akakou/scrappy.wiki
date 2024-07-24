@@ -18,14 +18,10 @@ where
 ### After(Extended Scrappy):
 
 Sign
-: Either one
-- $\sigma = \texttt{DAA\\_Sign}(\texttt{origin} || t', ...)$ 
-- $\sigma = \texttt{DAA\\_Sign}(\texttt{origin} || t || t', ...)$
+: $\sigma = \texttt{DAA\\_Sign}(\texttt{origin} || t || t', ...)$
 
 Verify
-: Either one
-- $0|1 = \texttt{DAA\\_Verify}(\sigma, \texttt{origin} || t', ...)$ 
-- $0|1 = \texttt{DAA\\_Verify}(\sigma, \texttt{origin} || t || t', ...)$
+: $0|1 = \texttt{DAA\\_Verify}(\sigma, \texttt{origin} || t || t', ...)$
 
 where 
 - $\texttt{origin}$ is the origin
