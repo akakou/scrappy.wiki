@@ -45,6 +45,6 @@ This is because the verifier cannot know the remaining choice for the following 
 - By Scrappy's unlinkability, the verifier cannot know the remaining choice $t$ because it requires user tracking.  
 (Conversely, to know this, the verifier would need to track users with another scheme.)
 
-# Remarks
+# Disclaimer
 
 This is just Kosei Akama's opinion and does not represent our team.
