@@ -1,5 +1,6 @@
-Although Scrappy is one of the **periodic** k-TAA,  
-we can easily extend Scrappy to make it work as k-TAA.　　
+Although Scrappy mainly allows a periodic rate limit,  
+Scrappy can be easily extended to implement a counter-based rate limit.
+
 
 ### Before(Original Scrappy):
 This works by setting parameters as follows:  
